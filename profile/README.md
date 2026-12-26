@@ -1,6 +1,6 @@
 ## You built it. Nobody came.
 
-[xcmo](https://xcmo.ai) is an AI CMO: an AI marketing employee for founders and small teams. It runs on your Mac inside Claude Code or Codex, plans where your paying customers could come from, and does the work once you approve the plan.
+[xcmo](https://xcmo.ai) is an AI CMO: an AI marketing employee for founders and small teams. It runs on your own computer, Mac or Windows 11, inside Claude Code or Codex, plans where your paying customers could come from, and does the work once you approve the plan.
 
 - **Install it in your AI tool:** [xcmo-ai/xcmo](https://github.com/xcmo-ai/xcmo)
 - **See an example:** [xcmo.ai/app](https://xcmo.ai/app)
